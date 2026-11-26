@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Share hub</title>
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+    <div class="hdr">
+        <div class="inner">
+         <h2><i>Share hub</i></h2>
+         <button class="create" onclick="window.location.href='/posts/new'">Create new post</button>
+        </div>
+     
+    </div>
+    
+    
+    <% for(post of posts){ %>
+     <div class="card">
+      <div class="card-header h">
+        <div><b><i>@<%= post.username %></i></b></div>
+      
+        <div><button class="create1" onclick="window.location.href='/posts/<%= post._id %>/edit'">Edit post</button>
+        <form style="display: inline-block;" method="POST" action="/posts/<%= post._id %>?_method=DELETE">
+          <button class="create2">Delete post</button>
+        </form></div>
+        
+        
+      </div>
+      <div class="card-body">
+       <figure>
+        <blockquote class="blockquote">
+         <p><%= post.content %></p>
+        </blockquote>
+       </figure>
+      </div>
+     </div>
+    <% } %>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>
+

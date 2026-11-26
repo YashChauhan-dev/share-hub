@@ -1,0 +1,61 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.hdr{
+    height: 9vh;
+    width: 100%;
+    background-color: aquamarine;
+}
+
+.inner{
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.2rem 2rem 0 2rem;
+}
+
+.create{
+    color: rgb(31, 95, 74);
+    background-color: rgb(83, 197, 159);
+    padding: 4px;
+   border: none;
+    border-radius: 8px;
+}
+.create1{
+    /* margin-left: 80%; */
+    color: rgb(31, 95, 74);
+    background-color: rgb(110, 214, 179);
+    padding: 4px;
+    border: none;
+    border-radius: 8px;
+   
+}
+.create2{
+    /* margin-left: 5px; */
+    color: rgb(114, 42, 42);
+    background-color: rgb(220, 117, 117);
+    padding: 4px;
+    border: none;
+    border-radius: 8px;
+}
+
+.card{
+    margin: 2rem;
+}
+
+.group-button{
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.h{
+    display: flex;
+    text-align: center;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
